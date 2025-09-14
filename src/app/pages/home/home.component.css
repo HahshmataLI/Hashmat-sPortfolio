@@ -1,0 +1,98 @@
+/* Hero Section Styling */
+.hero-section {
+  border-radius: 12px;
+  background-color: #ffffff; /* Light mode */
+  padding: 60px 20px;
+  transition: all 0.3s ease-in-out;
+  color: #212529; /* Default dark text for light mode */
+}
+
+body.dark-theme .hero-section {
+  background-color: #1a1a1a; /* Dark mode container */
+  color: #ffffff; /* White text for visibility */
+}
+
+/* Highlighted Text */
+.text-highlight {
+  color: #007bff;
+}
+
+body.dark-theme .text-highlight {
+  color: #00d4ff;
+}
+
+/* Typed.js Role Text */
+.typed-role {
+  color: #007bff;
+  font-weight: 600;
+}
+
+body.dark-theme .typed-role {
+  color: #00d4ff;
+}
+
+/* Hero Image */
+.hero-img {
+  max-width: 90%;
+  border-radius: 12px;
+  border: 5px solid #007bff;
+  transition: transform 0.3s ease;
+}
+
+.hero-img:hover {
+  transform: scale(1.03);
+}
+
+body.dark-theme .hero-img {
+  border-color: #00d4ff;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero-section {
+    text-align: center;
+  }
+}
+/* Section Wrapper */
+.services-section {
+  background-color: #ffffff; /* Light mode */
+  color: #212529; /* Dark text for light mode */
+  transition: background-color 0.3s ease-in-out, color 0.3s ease-in-out;
+}
+
+/* Dark Mode Styling */
+body.dark-theme .services-section {
+  background-color: #121212; /* Deep dark */
+  color: #ffffff; /* White text */
+}
+
+/* Title Accent */
+.section-title {
+  color: #007bff; /* Accent in light mode */
+}
+
+body.dark-theme .section-title {
+  color: #00d4ff; /* Accent in dark mode */
+}
+
+/* List Items */
+.service-list li {
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+}
+
+/* CTA Box */
+.cta-box {
+  background-color: #f4f4f4; /* Light mode box */
+}
+
+body.dark-theme .cta-box {
+  background-color: #1f1f1f; /* Dark mode box */
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .services-section {
+    text-align: center;
+  }
+}

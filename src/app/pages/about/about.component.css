@@ -1,0 +1,29 @@
+/* About Section Styling */
+.about-section {
+  /* background: linear-gradient(to right, #ffffff, #f8f9fa); */
+  padding: 80px 20px;
+  border-radius: 12px;
+  text-align: left;
+  transition: all 0.3s ease-in-out;
+}
+
+/* Image Styling */
+.about-img {
+  max-width: 90%;
+  height: auto;
+  border-radius: 10px;
+  border: 5px solid #007bff;
+  transition: transform 0.3s ease;
+}
+
+.about-img:hover {
+  transform: scale(1.05);
+}
+
+/* Text Styling */
+.about-text {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #555;
+}
+

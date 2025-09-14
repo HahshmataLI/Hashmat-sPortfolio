@@ -1,0 +1,18 @@
+<div class="container py-5 projects-section">
+  <h2 class="text-center fw-bold text-primary mb-4">My Projects</h2>
+
+  <div class="row g-4">
+    <div class="col-md-6 col-lg-4" *ngFor="let project of projects" data-aos="fade-up">
+      <div class="card project-card shadow-sm">
+        <img [src]="project.image" class="card-img-top project-img" alt="{{ project.name }}">
+        <div class="card-body">
+          <h5 class="card-title text-primary">{{ project.name }}</h5>
+          <div class="card-text project-description">
+            {{ project.description }}
+          </div>
+          <a [href]="project.link" class="btn btn-outline-primary mt-3" target="_blank">View Project</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
